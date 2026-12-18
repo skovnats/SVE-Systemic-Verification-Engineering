@@ -11,6 +11,19 @@ This file replaces five earlier, overlapping documents (two Investor Vision draf
 
 ---
 
+**Author’s Will & Oral Addendum (SVE License)**
+
+As the author and founder of S.V.E. (Systemic Verification Engineering), it is my explicit will that any work, methodology, model, or derivative output released under or referencing this license remains open to inquiry regarding its underlying ontology and foundational axioms.
+
+1. **Epistemic Requirement:** Upon request, authors and institutions must openly state the axioms of their ontology and metric space.
+2. **Ethical Baseline:** The work must respect the Golden Rule (*"Do not do to others what you would not want done to you"*). If rules are applied asymmetrically or human beings are treated as mere variables or collateral damage, the work fails the baseline of human dignity.
+
+**Revocation:** If an author or institution refuses to disclose their foundational axioms, or if **deliberate, uncorrected** logical or ethical contradictions (including violations of the Golden Rule) are identified, their right to use, apply, or cite the S.V.E. methodology under this license is automatically revoked.
+
+UPD 18.12.2026 14:50 CET
+
+---
+
 ```
 ═══════════════════════════════════════════════════════════════
   ⚠️  H Y P O T H E S E S  ⚠️
