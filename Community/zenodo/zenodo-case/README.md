@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Zenodo: awaiting human review. CERN Office of Data Privacy: 4 OC11 requests filed 21.12.2026, written response due within 90 days (by 21.03.2027) · last updated 2026-12-21
 
-On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the account of an independent researcher while he was publishing a new version of one record. Within minutes, his entire community `sve` (67 DOI-registered publications, about 9,400 downloads over 12 months) was taken offline, and DOIs cited by others stopped resolving. This repository documents the case in the open, with primary sources, as an n=1 case study of how an automated moderation system treats a single researcher. It will be updated with every reply.
+On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the account of an independent researcher while he was publishing a new version of one record ([drafts](https://www.dropbox.com/scl/fo/6wj4a51h0xapnqu33d5nw/APu6R_4Sbgpv-wQpLf6RxVE?rlkey=njmr124pkbmxvzjvn0txs58ii&dl=0)). Within minutes, his entire community `sve` (67 DOI-registered publications, about 9,400 downloads over 12 months) was taken offline, and DOIs cited by others stopped resolving. This repository documents the case in the open, with primary sources, as an n=1 case study of how an automated moderation system treats a single researcher. It will be updated with every reply.
 
 > Facts only. Every claim below links to a screenshot or document in this folder. No assessment of Zenodo staff, no legal advice.
 
