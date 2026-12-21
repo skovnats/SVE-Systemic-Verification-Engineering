@@ -1,6 +1,6 @@
 # Zenodo account block: an open case file
 
-**Status: OPEN.** Zenodo: awaiting human review. CERN Office of Data Privacy: 4 OC11 requests filed 21.12.2026, written response due within 90 days (by 21.03.2027) · last updated 2026-12-21
+**Status: OPEN.** Zenodo: awaiting human review. CERN Office of Data Privacy: 4 OC11 requests filed 21.12.2026; ID sent 21.12 for verification; ODP then assigns them to the Zenodo service, which has 90 days (clock paused during CERN's 14-day end-of-year closure) · last updated 2026-12-21
 
 On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the account of an independent researcher while he was publishing a new version of one record ([drafts](https://www.dropbox.com/scl/fo/6wj4a51h0xapnqu33d5nw/APu6R_4Sbgpv-wQpLf6RxVE?rlkey=njmr124pkbmxvzjvn0txs58ii&dl=0)). Within minutes, his entire community `sve` (67 DOI-registered publications, about 9,400 downloads over 12 months) was taken offline, and DOIs cited by others stopped resolving. This repository documents the case in the open, with primary sources, as an n=1 case study of how an automated moderation system treats a single researcher. It will be updated with every reply.
 
@@ -36,6 +36,9 @@ On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the ac
 | **21.12** 16:46 | "Proposed solution" = link to the Privacy Notice; ticket closes automatically on 29.12 unless answered within 5 working days | [PDF](correspondence/2026-12-21_1646_IN_cern-proposed-solution-autoclose.pdf) |
 | **21.12** 18:15 | Author replies: not resolved, do not close; access, objection, preserve logs | [PDF](correspondence/2026-12-21_1815_OUT_reply-to-cern-RQF4091907.pdf) |
 | **21.12** 18:27–18:31 | 4 new OC11 requests, one right per form as the portal requires: preserve data (RQF4093735), review of automated decision (RQF4093737), copy of data (RQF4093739), correct the "Spam"/"Misconduct" labels (RQF4093741) | [15](evidence/15_2026-12-21_1827_refrain-from-deletion-form.png)–[22](evidence/22_2026-12-21_1831_ticket-RQF4093741.png) |
+| **21.12** 18:58 | ODP closes RQF4091907: it answered the category selected ("legal basis"); the new tickets will be handled individually | [PDF](correspondence/2026-12-21_1858_IN_cern-RQF4091907-closed-again.pdf) |
+| **21.12** 19:06 | ODP on RQF4093735: identity check (once, for all tickets), then assignment to Zenodo; 90 days + 14-day closure pause | [PDF](correspondence/2026-12-21_1906_IN_cern-odp-id-verification.pdf) |
+| **21.12** 19:15–19:20 | Author confirms; the upload link opens a CERN SSO login, so the ID is sent by e-mail instead | [PDF](correspondence/2026-12-21_1920_OUT_id-sent-by-email-RQF4093739.pdf), [23](evidence/23_2026-12-21_1918_cernbox-upload-link-requires-sso.png) |
 
 <p>
 <img src="evidence/01_1939_block-banner-on-publish.png" width="49%">
@@ -64,7 +67,7 @@ Since 19.12 the version DOIs return 404 at the DataCite API but remain registere
 3. **No reason given.** The notice names neither the file nor the criterion from "What content is not suitable for Zenodo".
 4. **No access to own data.** The author cannot see or fix the draft that triggered the block (403).
 5. **Timing gap.** Removal is instant and automatic; review takes "3–4 weeks", during which cited DOIs do not resolve.
-6. **Referral loop.** The Privacy Notice says objections to automatic decisions go to Zenodo Support; CERN's privacy office also sends the user back to Zenodo Support, whose queue is 3–4 weeks. Note: the request was filed under the form category "Enquire about the legal basis and purpose", and the office answered that category, not the attached access request and objection.
+6. **Referral loop (resolved on CERN's side).** The Privacy Notice says objections to automatic decisions go to Zenodo Support; CERN's privacy office also sends the user back to Zenodo Support, whose queue is 3–4 weeks. Note: the request was filed under the form category "Enquire about the legal basis and purpose", and the office answered that category, not the attached access request and objection. After separate requests were filed, the ODP took them up within ~30 minutes.
 7. **Log retention.** Per the Privacy Notice, community audit logs are kept 5 months, other logs 13 months. Without a preservation request the evidence of the decision may expire before a review ends.
 8. **Precedent.** A similar automated block at OSF (COS) in 2025–26 was reversed after review, and COS acknowledged in writing that the appeal had been mishandled (Annex A5, pp. 6–7).
 
@@ -97,7 +100,15 @@ Append one row per message, newest last. Put files in `correspondence/` as `YYYY
 | 2026-12-21 18:29 | OUT | author → CERN Data Privacy | Review of automated decision-making → RQF4093737 | [form](evidence/17_2026-12-21_1829_review-automated-decision-form.png), [ticket](evidence/18_2026-12-21_1829_ticket-RQF4093737.png) |
 | 2026-12-21 18:30 | OUT | author → CERN Data Privacy | Obtain a copy of personal data → RQF4093739 | [form](evidence/19_2026-12-21_1830_obtain-copy-form.png), [ticket](evidence/20_2026-12-21_1830_ticket-RQF4093739.png) |
 | 2026-12-21 18:31 | OUT | author → CERN Data Privacy | Correct the "Spam"/"Misconduct" labels → RQF4093741 | [form](evidence/21_2026-12-21_1831_correct-labels-form.png), [ticket](evidence/22_2026-12-21_1831_ticket-RQF4093741.png) |
-| _pending_ | IN | CERN Data Privacy | _Responses to RQF4093735/37/39/41, due by 21.03.2027_ | |
+| 2026-12-21 18:58 | IN | CERN ODP → author | RQF4091907 closed again (category answered) | [pdf](correspondence/2026-12-21_1858_IN_cern-RQF4091907-closed-again.pdf) |
+| 2026-12-21 19:03 | IN | CERN Service Desk → author | RQF4093735 opened | [pdf](correspondence/2026-12-21_1903_IN_cern-ticket-RQF4093735-opened.pdf) |
+| 2026-12-21 19:06 | IN | CERN ODP → author | ID verification requested; then assignment to Zenodo, 90 days | [pdf](correspondence/2026-12-21_1906_IN_cern-odp-id-verification.pdf) (upload link removed) |
+| 2026-12-21 19:13 | IN | CERN Service Desk → author | RQF4093739 opened | [pdf](correspondence/2026-12-21_1913_IN_cern-ticket-RQF4093739-opened.pdf) |
+| 2026-12-21 19:15 | OUT | author → CERN ODP | ID copy for all 4 requests; agrees RQF4091907 stays closed | [pdf](correspondence/2026-12-21_1915_OUT_id-uploaded-RQF4093735.pdf) (upload link removed) |
+| 2026-12-21 19:18 | IN | CERN Service Desk → author | Automatic update on RQF4093735 (echo of the reply) | [pdf](correspondence/2026-12-21_1918_IN_cern-RQF4093735-update-echo.pdf) (upload link removed) |
+| 2026-12-21 19:20 | OUT | author → CERN ODP | Upload link required CERN SSO login; ID sent as e-mail attachment instead (attachment not published) | [pdf](correspondence/2026-12-21_1920_OUT_id-sent-by-email-RQF4093739.pdf), [png](evidence/23_2026-12-21_1918_cernbox-upload-link-requires-sso.png) |
+| _pending_ | IN | CERN ODP | _Identity confirmed, requests assigned to Zenodo_ | |
+| _pending_ | IN | Zenodo service via ODP | _Responses to RQF4093735/37/39/41 (90 days from assignment + closure pause)_ | |
 
 **Right of reply.** Zenodo / CERN are welcome to respond; any reply will be published here in full and unedited, next to the author's answer.
 
