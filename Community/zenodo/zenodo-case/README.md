@@ -1,6 +1,6 @@
 # Zenodo account block: an open case file
 
-**Status: OPEN.** Zenodo: awaiting human review. CERN Office of Data Privacy: 4 OC11 requests filed 21.12.2026; identity verified 21.12, requests assigned to the Zenodo service: 90 days + 14-day end-of-year pause, i.e. **due ≈ 4 April 2027**. Correction request (labels) referred to Zenodo Support / the review ticket · last updated 2026-12-22
+**Status: OPEN.** Zenodo: awaiting human review. CERN Office of Data Privacy: 4 OC11 requests filed 21.12.2026; identity verified 21.12, requests assigned to the Zenodo service: 90 days + 14-day end-of-year pause, i.e. **due ≈ 4 April 2027**. Correction request (labels) closed 21.12: depends on Zenodo's moderation outcome. Zenodo team is on the ticket watchlist · last updated 2026-12-22
 
 On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the account of an independent researcher while he was publishing a new version of one record. Within minutes, his entire community `sve` (67 DOI-registered publications, about 9,400 downloads over 12 months) was taken offline, and DOIs cited by others stopped resolving. This repository documents the case in the open, with primary sources, as an n=1 case study of how an automated moderation system treats a single researcher. It will be updated with every reply.
 
@@ -44,6 +44,7 @@ On **19 Dec 2026, 19:39 CET**, Zenodo's automated spam classifier blocked the ac
 | **21.12** 19:25–19:28 | ODP: identity verified, requests assigned to Zenodo (due ≈ 04.04.2027); correction of labels declined as "service-related, not data protection" | [PDF](correspondence/2026-12-21_1928_IN_cern-identity-verified-assigned-to-zenodo.pdf), [PDF](correspondence/2026-12-21_1925_IN_cern-RQF4093741-labels-not-personal-data.pdf) |
 | **21.12** evening | Full research archive re-published on OSF ([10.17605/OSF.IO/9U7S2](https://doi.org/10.17605/OSF.IO/9U7S2)) and Hugging Face ([10.57967/hf/12658](https://doi.org/10.57967/hf/12658)), plus 5 mirrors incl. IPFS; original Zenodo DOIs remain the canonical references | see Key facts |
 | **22.12** 12:44 | Author discloses to CERN/Zenodo a second account and community `sve-archive` with one archive record ([25495780](https://zenodo.org/records/25495780)); no further uploads while the review is pending | [PDF](correspondence/2026-12-22_1244_OUT_disclosure-second-account-RQF4093735.pdf) |
+| **22.12** 13:18 | ODP: the Zenodo team is on the ticket's watchlist, so the disclosure reached them directly | [PDF](correspondence/2026-12-22_1318_IN_cern-zenodo-team-on-watchlist.pdf) |
 
 <p>
 <img src="evidence/01_1939_block-banner-on-publish.png" width="49%">
@@ -118,7 +119,9 @@ Append one row per message, newest last. Put files in `correspondence/` as `YYYY
 | 2026-12-21 19:28 | IN | CERN ODP → author | Identity verified; requests assigned to Zenodo as Controlling Service (90 days + 14-day closure) | [pdf](correspondence/2026-12-21_1928_IN_cern-identity-verified-assigned-to-zenodo.pdf) |
 | 2026-12-21 19:31 | IN | CERN ODP → author | RQF4093739: identity verified via the secure link; author may delete the ID copy from the ticket; assigned to Zenodo | [pdf](correspondence/2026-12-21_1931_IN_cern-RQF4093739-verified-assigned.pdf) |
 | 2026-12-21 ~19:35 | OUT | author → CERN ODP | RQF4093741: agrees to merge into RQF4093737 if the review covers account status "blocked" and the notes "User was blocked" | [md](correspondence/2026-12-21_1935_OUT_reply-RQF4093741.md) |
+| 2026-12-21 20:00 | IN | CERN ODP → author | RQF4093741 closed: under OC11 correction needs the data to be factually incorrect, which "cannot be established without the moderation of Zenodo" | [pdf](correspondence/2026-12-21_2000_IN_cern-RQF4093741-closed.pdf) |
 | 2026-12-22 12:44 | OUT | author → CERN ODP (for Zenodo) | Discloses a second account, community `sve-archive` and record [25495780](https://zenodo.org/records/25495780) (preservation only); no further uploads during review; offers to restrict/remove | [pdf](correspondence/2026-12-22_1244_OUT_disclosure-second-account-RQF4093735.pdf) |
+| 2026-12-22 13:18 | IN | CERN ODP → author (cc zenodo-supporters@cern.ch) | Zenodo team is on the watchlist of RQF4093735 and sees everything written there | [pdf](correspondence/2026-12-22_1318_IN_cern-zenodo-team-on-watchlist.pdf) |
 | _pending_ | IN | Zenodo service via ODP | _Responses to RQF4093735/37/39/41 (90 days from assignment + closure pause)_ | |
 
 **Right of reply.** Zenodo / CERN are welcome to respond; any reply will be published here in full and unedited, next to the author's answer.
